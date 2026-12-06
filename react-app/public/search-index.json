@@ -1,0 +1,902 @@
+[
+  {
+    "route": "/",
+    "title": "GES"
+  },
+  {
+    "route": "/nouvelles/etre-dans-le-top-10-du-palmares-nettement-insuffisant/",
+    "title": "Être dans le top 10 du palmarès : nettement insuffisant! – GES"
+  },
+  {
+    "route": "/nouvelles/le-modele-scolaire-est-il-depasse/",
+    "title": "Le modèle scolaire est-il dépassé ? – GES"
+  },
+  {
+    "route": "/nouvelles/le-succes-ca-se-porte-bien-des-eleves-du-college-sainte-anne-sassocient-a-une-marque-quebecoise-emblematique-pour-une-experience-entrepreneuriale-unique/",
+    "title": "Le succès, ça se porte bien : Des élèves du GES s’associent à une marque québécoise emblématique pour une expérience entrepreneuriale unique – GES"
+  },
+  {
+    "route": "/nouvelles/le-prix-de-ne-jamais-se-tromper/",
+    "title": "Le prix de ne jamais se tromper – GES"
+  },
+  {
+    "route": "/nouvelles/quand-des-eleves-du-college-sainte-anne-reflechissent-a-lavenir-de-la-tele-avec-lia/",
+    "title": "Quand des élèves du GES réfléchissent à l’avenir de la télé avec l’IA – GES"
+  },
+  {
+    "route": "/nouvelles/le-college-sainte-anne-rosemont-cree-un-nouveau-parcours-pour-les-eleves-vivant-des-difficultes-dapprentissage/",
+    "title": "Le GES Rosemont crée un nouveau parcours pour les élèves vivant des difficultés d’apprentissage – GES"
+  },
+  {
+    "route": "/nouvelles/le-college-sainte-anne-prend-le-virage-de-lia/",
+    "title": "Le GES prend le virage de l’IA – GES"
+  },
+  {
+    "route": "/nouvelles/le-college-sainte-anne-offrira-un-cadeau-de-fin-detudes-a-ses-finissants-un-pavillon-pour-faciliter-leur-passage-au-collegial/",
+    "title": "Le GES offrira un cadeau de fin d’études à ses finissants: un pavillon pour faciliter leur passage au collégial – GES"
+  },
+  {
+    "route": "/nouvelles/place-a-une-ecole-reinventee-a-rosemont/",
+    "title": "Place à une école réinventée à Rosemont – GES"
+  },
+  {
+    "route": "/nouvelles/enseignant-es-pourquoi-utiliser-les-robots-conversationnels/",
+    "title": "Enseignant.es: Pourquoi utiliser les robots conversationnels? – GES"
+  },
+  {
+    "route": "/nouvelles/eleves-pourquoi-utiliser-les-robots-conversationnels/",
+    "title": "Élèves: Pourquoi utiliser les robots conversationnels – GES"
+  },
+  {
+    "route": "/nouvelles/affiner-les-reponses/",
+    "title": "Affiner les réponses – GES"
+  },
+  {
+    "route": "/nouvelles/minimiser-les-risques-de-plagiat/",
+    "title": "Minimiser les risques de plagiat – GES"
+  },
+  {
+    "route": "/nouvelles/et-le-droit-dauteur/",
+    "title": "Et le droit d’auteur? – GES"
+  },
+  {
+    "route": "/nouvelles/detecter-le-plagiat/",
+    "title": "Détecter le plagiat – GES"
+  },
+  {
+    "route": "/nouvelles/contre-verifier-les-informations/",
+    "title": "Contre-vérifier les informations – GES"
+  },
+  {
+    "route": "/nouvelles/citer-un-robot-conversationnel/",
+    "title": "Citer un robot conversationnel – GES"
+  },
+  {
+    "route": "/nouvelles/citer-du-contenu-multimedia/",
+    "title": "Citer du contenu multimédia – GES"
+  },
+  {
+    "route": "/nouvelles/formuler-de-bonnes-requetes-prompts/",
+    "title": "Formuler de bonnes requêtes (prompts) – GES"
+  },
+  {
+    "route": "/nouvelles/introduction-a-lhallucination/",
+    "title": "Introduction à l’hallucination – GES"
+  },
+  {
+    "route": "/nouvelles/conditions-dutilisation/",
+    "title": "Conditions d’utilisation – GES"
+  },
+  {
+    "route": "/nouvelles/glossaire/",
+    "title": "Glossaire – GES"
+  },
+  {
+    "route": "/nouvelles/introduction-au-plagiat/",
+    "title": "Introduction au plagiat – GES"
+  },
+  {
+    "route": "/nouvelles/aventure-solidaire-et-engagement-citoyen-les-eleves-du-college-sainte-anne-de-lachine-passent-a-laction/",
+    "title": "Aventure solidaire et engagement citoyen :  les élèves du GES de Lachine passent à l’action – GES"
+  },
+  {
+    "route": "/nouvelles/briana-lalla-portrait-dune-future-neurologue-pediatrique/",
+    "title": "Briana Lalla :  portrait d’une future neurologue pédiatrique – GES"
+  },
+  {
+    "route": "/nouvelles/le-college-sainte-anne-couronne-entreprise-de-lannee-au-concours-les-mercuriades/",
+    "title": "Le GES, couronné Entreprise de l’année au concours Les Mercuriades – GES"
+  },
+  {
+    "route": "/nouvelles/confidentialite-et-protection-de-la-vie-privee/",
+    "title": "Confidentialité et protection de la vie privée – GES"
+  },
+  {
+    "route": "/nouvelles/emilia-une-revolution-sannonce-au-quebec-pour-nos-enseignants/",
+    "title": "Emilia : une révolution s’annonce au Québec pour nos enseignants – GES"
+  },
+  {
+    "route": "/nouvelles/journee-internationale-des-femmes-et-des-filles-en-science/",
+    "title": "Journée internationale des femmes et des filles en science – GES"
+  },
+  {
+    "route": "/nouvelles/projet-dengagement-citoyen-depart-imminent-deleves-du-college-sainte-anne-vers-les-quatre-coins-du-monde/",
+    "title": "Projet d’engagement citoyen: Départ imminent d’élèves  du GES vers les quatre coins du monde – GES"
+  },
+  {
+    "route": "/nouvelles/la-famille-du-college-sainte-anne-sagrandit/",
+    "title": "La famille du GES s’agrandit – GES"
+  },
+  {
+    "route": "/nouvelles/ia-generative/",
+    "title": "Le GES forme les parents à l’IA générative pour préparer la nouvelle génération aux défis du futur. – GES"
+  },
+  {
+    "route": "/nouvelles/une-idee-qui-mobilise-gym-exterieur-un-projet-collectif-au-service-de-la-communaute/",
+    "title": "Une idée qui mobilise ! Gym extérieur : un projet collectif au service de la communauté – GES"
+  },
+  {
+    "route": "/nouvelles/rocket-science-un-cours-de-sciences-pas-comme-les-autres/",
+    "title": "Rocket Science : Un cours de sciences pas comme les autres – GES"
+  },
+  {
+    "route": "/nouvelles/la-chimie-du-pain-et-lethique-en-salle-durgence-au-menu-de-la-premiere-semaine-de-linterdisciplinarite-du-cisa/",
+    "title": "La chimie du pain et l’éthique en salle d’urgence au menu de la première Semaine de l’interdisciplinarité du CiSA – GES"
+  },
+  {
+    "route": "/nouvelles/lentreprise-ecole-scoloco-devoile-un-modele-de-sneakers-interactifs-concu-par-une-etudiante-du-college-sainte-anne-et-sassocie-au-coureur-automobile-bertrand-godin/",
+    "title": "L’entreprise-école SCOLOCO dévoile un modèle de sneakers interactifs conçu par une étudiante du GES et s’associe au coureur automobile Bertrand Godin – GES"
+  },
+  {
+    "route": "/nouvelles/un-projet-pedagogique-audacieux-qui-marche-le-college-sainte-anne-favorise-leclosion-de-la-fibre-entrepreneuriale/",
+    "title": "Un projet pédagogique audacieux qui marche ! Le GES favorise l’éclosion de la fibre entrepreneuriale – GES"
+  },
+  {
+    "route": "/nouvelles/lecole-buissonniere-et-le-college-sainte-anne-unissent-leur-projet-educatif/",
+    "title": "L’école Buissonnière et le GES unissent leur projet éducatif – GES"
+  },
+  {
+    "route": "/nouvelles/osons-la-suite-un-balado-signe-sainte-anne/",
+    "title": "Osons la suite, un balado signé GES – GES"
+  },
+  {
+    "route": "/nouvelles/le-college-sainte-anne-lancera-un-laboratoire-dinnovation/",
+    "title": "Le GES lancera un laboratoire d’innovation – GES"
+  },
+  {
+    "route": "/nouvelles/aider-son-enfant-a-accepter-lechec/",
+    "title": "Aider son enfant à accepter l’échec – GES"
+  },
+  {
+    "route": "/nouvelles/comment-bien-apprendre-en-ligne/",
+    "title": "Comment bien apprendre en ligne – GES"
+  },
+  {
+    "route": "/nouvelles/la-pedagogie-active-2/",
+    "title": "La pédagogie active à distance vécue par les enseignants de GES – GES"
+  },
+  {
+    "route": "/nouvelles/aider-son-enfant-a-apprendre/",
+    "title": "Aider son enfant à apprendre – GES"
+  },
+  {
+    "route": "/nouvelles/designer-son-cours-a-distance/",
+    "title": "Designer son cours à distance – GES"
+  },
+  {
+    "route": "/nouvelles/comment-aider-votre-enfant-a-rester-motive-a-lecole-2/",
+    "title": "Comment aider votre enfant à rester motivé à l’école – GES"
+  },
+  {
+    "route": "/nouvelles/lacademie-sainte-anne-devient-le-college-sainte-anne-prescolaire-et-primaire/",
+    "title": "L’académie GES devient le GES, préscolaire et primaire – GES"
+  },
+  {
+    "route": "/nouvelles/lenseignement-a-distance-ce-quen-dit-la-recherche/",
+    "title": "L’enseignement à distance : ce qu’en dit la recherche – GES"
+  },
+  {
+    "route": "/nouvelles/preparer-son-ecole-pour-la-rentree-2020/",
+    "title": "Préparer son école pour la rentrée 2020 – GES"
+  },
+  {
+    "route": "/nouvelles/astuces-pour-engager-les-eleves-a-distance/",
+    "title": "Astuces pour engager les élèves à distance – GES"
+  },
+  {
+    "route": "/nouvelles/avis-de-nomination-fondation-sainte-anne/",
+    "title": "Avis de nomination – Fondation GES – GES"
+  },
+  {
+    "route": "/nouvelles/comment-reussir-sa-video-denseignement/",
+    "title": "Comment réussir sa vidéo d’enseignement – GES"
+  },
+  {
+    "route": "/nouvelles/avis-de-nomination-2/",
+    "title": "Avis de nomination – Collégial international GES – GES"
+  },
+  {
+    "route": "/nouvelles/avis-de-nomination/",
+    "title": "Avis de nomination – Collégial international GES – GES"
+  },
+  {
+    "route": "/nouvelles/comment-reussir-sa-visioclasse-2/",
+    "title": "Comment réussir sa « visio-classe » – GES"
+  },
+  {
+    "route": "/nouvelles/guide-des-bonnes-pratiques-en-enseignement-a-distance/",
+    "title": "Guide des bonnes pratiques en enseignement à distance – GES"
+  },
+  {
+    "route": "/nouvelles/netiquette/",
+    "title": "Nétiquette – GES"
+  },
+  {
+    "route": "/nouvelles/les-equipes-de-hockey-du-college-sainte-anne-integrent-la-ligue-de-hockey-interscolaire-du-quebec/",
+    "title": "Les équipes de hockey du GES intègrent  la Ligue de hockey interscolaire du Québec – GES"
+  },
+  {
+    "route": "/nouvelles/des-eleves-de-sainte-anne-vulgarisent-les-10-decouvertes-de-lannee-pour-quebec-science/",
+    "title": "Des élèves de GES vulgarisent  les 10 découvertes de l’année pour Québec Science – GES"
+  },
+  {
+    "route": "/nouvelles/votez-pour-lacademie-sainte-anne-finaliste-du-prix-demain-le-quebec/",
+    "title": "Votez pour l’Académie GES, finaliste du Prix Demain le Québec – GES"
+  },
+  {
+    "route": "/nouvelles/6-conseils-pour-levalution-formative-a-distance/",
+    "title": "6 conseils pour évaluer les apprentissages à distance – GES"
+  },
+  {
+    "route": "/nouvelles/des-eleves-du-college-sainte-anne-senvoleront-bientot-pour-lasie-et-lafrique/",
+    "title": "Des élèves du GES s’envoleront bientôt pour l’Asie et l’Afrique – GES"
+  },
+  {
+    "route": "/nouvelles/comment-maintenir-leffet-prof-en-ligne/",
+    "title": "Comment maintenir l’effet prof… en ligne? – GES"
+  },
+  {
+    "route": "/nouvelles/portes-ouvertes-du-collegialune-formation-bilingue-qui-ouvre-les-portes-des-universites-dici-et-dailleurs/",
+    "title": "Portes ouvertes du Collégial: Une formation bilingue qui ouvre les portes des universités d’ici et d’ailleurs – GES"
+  },
+  {
+    "route": "/nouvelles/osons-lia-a-lecole/",
+    "title": "OSONS L’IA À L’ÉCOLE – Essai grand public sur l’intelligence artificielle dans le monde de l’éducation – GES"
+  },
+  {
+    "route": "/nouvelles/formations-2019-2020/",
+    "title": "Formations 2019-2020 – GES"
+  },
+  {
+    "route": "/nouvelles/osons-lia-a-lecole-2/",
+    "title": "Osons l’IA à l’école – GES"
+  },
+  {
+    "route": "/nouvelles/les-etudiants-du-collegial-sainte-anne-se-mobilisent-pour-le-climat-sans-manquer-un-seul-cours/",
+    "title": "Les étudiants du Collégial GES se mobilisent pour le climat sans manquer un seul cours! – GES"
+  },
+  {
+    "route": "/nouvelles/portes-ouvertes-le-14-septembrelacademie-sainte-anne-une-ecole-qui-ne-fait-rien-comme-les-autres/",
+    "title": "Portes ouvertes, le 14 septembre: L’Académie GES : une école qui ne fait rien comme les autres – GES"
+  },
+  {
+    "route": "/nouvelles/ouverture-prevue-a-lautomne-2021le-college-sainte-anne-devoile-son-ecole-du-futur/",
+    "title": "Ouverture prévue à l’automne 2021: LE GES DÉVOILE SON ÉCOLE DU FUTUR – GES"
+  },
+  {
+    "route": "/nouvelles/portes-ouvertes-au-secondaire-le-14-septembre-2019sainte-anne-le-college-qui-ose-reinventer-lecole/",
+    "title": "Portes ouvertes au secondaire – le 14 septembre 2019: GES, le collège qui ose réinventer l’école – GES"
+  },
+  {
+    "route": "/nouvelles/lecole-dehors-sainte-anne-lance-un-nouveau-programme-plein-air/",
+    "title": "L’école dehors – GES lance un nouveau programme plein air – GES"
+  },
+  {
+    "route": "/nouvelles/scoloco/",
+    "title": "Faire un pied de nez à la mode: Des élèves du GES participent au lancement d’une nouvelle marque de chaussures écoresponsables – GES"
+  },
+  {
+    "route": "/nouvelles/formationslecole-verte/",
+    "title": "FormationsL’école verte – GES"
+  },
+  {
+    "route": "/nouvelles/quest-ce-que-je-faire-plus-tard/",
+    "title": "Qu’est-ce que je vais faire plus tard ? – GES"
+  },
+  {
+    "route": "/nouvelles/education-comme-mode-de-vie/",
+    "title": "L’éducation vue comme une phase de la vie doit être repensée – GES"
+  },
+  {
+    "route": "/nouvelles/lia-arrive-au-college-sainte-anne-avec-la-creation-dun-assistant-enseignant-virtuel/",
+    "title": "L’IA arrive au GES  avec la création d’un assistant-enseignant virtuel – GES"
+  },
+  {
+    "route": "/nouvelles/quelques-minutes-par-jour-pendant-28-jours-gardez-la-forme-avec-defi-toi/",
+    "title": "Quelques minutes par jour pendant 28 jours : gardez la forme avec Défi-Toi – GES"
+  },
+  {
+    "route": "/nouvelles/presences/",
+    "title": "Je ne prends plus les présences, je les donne – GES"
+  },
+  {
+    "route": "/nouvelles/nouvelle-salle-collaborative-au-collegial/",
+    "title": "Nouvelle salle collaborative au Collégial international GES – GES"
+  },
+  {
+    "route": "/nouvelles/collegial-classe-collaborative/",
+    "title": "Le Collégial international GES se dote  d’une salle de classe collaborative – GES"
+  },
+  {
+    "route": "/nouvelles/une-premiere-journee-carboneige-au-college-sainte-anne/",
+    "title": "Une première journée carboneige au GES ! – GES"
+  },
+  {
+    "route": "/nouvelles/un-camp-mille-talents-le-camp-sainte-anne-devoile-sa-nouvelle-programmation/",
+    "title": "Un camp, mille talents : le Camp GES dévoile sa nouvelle programmation – GES"
+  },
+  {
+    "route": "/nouvelles/enseigner-la-vulnerabilite-2/",
+    "title": "Enseigner la vulnérabilité – GES"
+  },
+  {
+    "route": "/nouvelles/les-dragons-du-college-sainte-anne-seront-les-hotes-des-parties-de-saison-reguliere-de-la-ligue-de-hockey-preparatoire-scolaire/",
+    "title": "Les Dragons du GES seront les hôtes des parties de saison régulière de la Ligue de hockey préparatoire scolaire – GES"
+  },
+  {
+    "route": "/nouvelles/le-pdg-du-college-sainte-anne-ugo-cavenaghi-au-conseil-superieur-de-leducation/",
+    "title": "Le PDG du GES, Ugo Cavenaghi,  au Conseil supérieur de l’éducation – GES"
+  },
+  {
+    "route": "/nouvelles/le-collegial-international-sainte-anne-offre-un-nouveau-parcours-detudes-en-entrepreneuriat/",
+    "title": "Le Collégial international GES offre du nouveau aux jeunes entrepreneurs dans l’âme – GES"
+  },
+  {
+    "route": "/nouvelles/ouverts-sur-le-monde-et-engages-les-eleves-du-programme-defimonde-presentent-leurs-projets-2019/",
+    "title": "Ouverts sur le monde et engagés : les élèves du programme DéfiMonde  présentent leurs projets 2019 – GES"
+  },
+  {
+    "route": "/nouvelles/enseigner-lempathie/",
+    "title": "Enseigner l’empathie – GES"
+  },
+  {
+    "route": "/nouvelles/building-22-2/",
+    "title": "Building 22 – GES"
+  },
+  {
+    "route": "/nouvelles/enseigner-la-creativite/",
+    "title": "Enseigner la créativité – GES"
+  },
+  {
+    "route": "/nouvelles/avis-de-nomination-julie-dubois-deviendra-la-nouvelle-directrice-du-college-sainte-anne/",
+    "title": "AVIS DE NOMINATION Julie Dubois deviendra la nouvelle directrice du GES – GES"
+  },
+  {
+    "route": "/nouvelles/levaluation-et-lestime/",
+    "title": "L’évaluation et l’estime – GES"
+  },
+  {
+    "route": "/nouvelles/avez-vous-des-questions-2/",
+    "title": "Avez-vous des questions? – GES"
+  },
+  {
+    "route": "/nouvelles/faire-avant-de-comprendre-2/",
+    "title": "Faire avant de comprendre – GES"
+  },
+  {
+    "route": "/nouvelles/ia-fait-ses-classes-2-article-2/",
+    "title": "L’IA fait ses classes 2 – GES"
+  },
+  {
+    "route": "/nouvelles/la-personnalisation-ne-devrait-pas-attendre-lintelligence-artificielle/",
+    "title": "La personnalisation ne devrait pas attendre l’intelligence artificielle – GES"
+  },
+  {
+    "route": "/nouvelles/le-collegial-international-sainte-anne-lance-un-nouveau-profil-collegial-en-administration-marketing/",
+    "title": "Le Collégial international GES lance un nouveau profil collégial en administration-marketing – GES"
+  },
+  {
+    "route": "/nouvelles/une-evaluation-est-un-debut-2/",
+    "title": "Une évaluation est un début – GES"
+  },
+  {
+    "route": "/nouvelles/se-preparer-a-demain/",
+    "title": "Se préparer à demain… – GES"
+  },
+  {
+    "route": "/nouvelles/formations-2018-2019-2/",
+    "title": "Formations à venir – GES"
+  },
+  {
+    "route": "/nouvelles/la-collaboration-est-elle-souhaitee-au-collegial-2/",
+    "title": "La collaboration est-elle souhaitée au collégial ? – GES"
+  },
+  {
+    "route": "/nouvelles/une-activite-de-plantation-reussie-a-lacademie-sainte-anne/",
+    "title": "Une activité de plantation réussie à l’Académie GES ! – GES"
+  },
+  {
+    "route": "/nouvelles/2400/",
+    "title": "La collaboration – GES"
+  },
+  {
+    "route": "/nouvelles/les-eleves-de-sainte-anne-courent-et-recueillent-la-somme-de-66-611-pour-sainte-justine-2/",
+    "title": "Les élèves de GES courent et recueillent la somme de 66 611 $ pour Sainte-Justine ! – GES"
+  },
+  {
+    "route": "/nouvelles/elections-quebecoisesdes-eleves-du-college-sainte-anne-et-du-college-regina-assumpta-posent-leurs-questions-aux-partis-politiques/",
+    "title": "Élections québécoises: Des élèves du GES et du Collège Regina Assumpta posent leurs questions aux partis politiques – GES"
+  },
+  {
+    "route": "/nouvelles/portes-ouvertes-le-15-septembre-2018le-college-sainte-anne-un-lieu-dapprentissage-qui-forme-les-esprits-creatifs-de-demain/",
+    "title": "Portes ouvertes – le 15 septembre 2018: Le GES, un lieu d’apprentissage qui forme les esprits créatifs de demain – GES"
+  },
+  {
+    "route": "/nouvelles/les-neuromythes/",
+    "title": "Les neuromythes – GES"
+  },
+  {
+    "route": "/nouvelles/portes-ouvertes-a-lacademie-sainte-anne-le-samedi-15-septembre/",
+    "title": "Portes ouvertes à l’Académie GES, le samedi 15 septembre – GES"
+  },
+  {
+    "route": "/nouvelles/lia-fait-ses-classes-comment-lintelligence-artificielle-bouleversera-t-elle-lecole/",
+    "title": "L’IA fait ses classes – Comment l’intelligence artificielle bouleversera-t-elle l’école? – GES"
+  },
+  {
+    "route": "/nouvelles/invitation-a-lexpo-les-correspondances-2018-une-immersion-dans-les-projets-des-finissants-du-cisa/",
+    "title": "Invitation à l’expo Les Correspondances 2018: une immersion dans les projets des finissants du CiSA! – GES"
+  },
+  {
+    "route": "/nouvelles/avis-de-nomination-sylvie-bourbonniere-nommee-directrice-de-la-fondation-sainte-anne-et-des-relations-avec-les-anciens/",
+    "title": "AVIS DE NOMINATION Sylvie Bourbonnière nommée directrice de la Fondation GES et des relations avec les anciens – GES"
+  },
+  {
+    "route": "/nouvelles/avis-de-nomination-daniel-sincu-nomme-directeur-des-etudes-du-collegial-international-sainte-anne/",
+    "title": "AVIS DE NOMINATION Daniel Sincu nommé directeur des études du Collégial international GES – GES"
+  },
+  {
+    "route": "/nouvelles/workshop-lia-fait-ses-classes/",
+    "title": "Workshop sur l’intelligence artificielle en éducation – GES"
+  },
+  {
+    "route": "/nouvelles/levaluation-revue-et-corrigee-par-nos-enseignants-2/",
+    "title": "L’évaluation, revue et corrigée par nos enseignants – GES"
+  },
+  {
+    "route": "/nouvelles/cet-ete-sainte-anne-danse-avec-les-grands-ballets/",
+    "title": "Cet été, GES danse… avec Les Grands Ballets! – GES"
+  },
+  {
+    "route": "/nouvelles/la-pedagogie-inclusive-conception-universelle-de-lapprentissage-2/",
+    "title": "La pédagogie inclusive : conception universelle de l’apprentissage – GES"
+  },
+  {
+    "route": "/nouvelles/bootcamp-pedagogique-2/",
+    "title": "Inscrivez-vous dès maintenant au bootcamp pédagogique! – GES"
+  },
+  {
+    "route": "/nouvelles/des-bourses-pour-stimuler-linnovation-pedagogiquealler-plus-loin-en-creant-des-applications-en-realite-virtuelle/",
+    "title": "Des bourses pour stimuler l’innovation pédagogique: ALLER PLUS LOIN EN CRÉANT DES APPLICATIONS EN RÉALITÉ VIRTUELLE – GES"
+  },
+  {
+    "route": "/nouvelles/creer-des-jeux-pour-sa-classe-2/",
+    "title": "Créer des jeux pour sa classe – GES"
+  },
+  {
+    "route": "/nouvelles/le-college-sainte-anne-vit-une-journee-dapprentissage-a-distance/",
+    "title": "Le GES vit une journée d’apprentissage à distance – GES"
+  },
+  {
+    "route": "/nouvelles/la-motivation-2/",
+    "title": "La motivation – GES"
+  },
+  {
+    "route": "/nouvelles/sejours-linguistiques-de-sainte-annevivre-une-veritable-immersion-linguistique-dans-la-ville-des-festivals/",
+    "title": "Séjours linguistiques de GES: Vivre une véritable immersion linguistique dans la ville des festivals – GES"
+  },
+  {
+    "route": "/nouvelles/le-camp-estival-sainte-anne-du-nouveau-pour-developper-sa-creativite-et-son-leadership/",
+    "title": "Le Camp estival GES :  du nouveau pour développer sa créativité et son leadership – GES"
+  },
+  {
+    "route": "/nouvelles/jeunes-et-engages-les-eleves-du-programme-defimonde-devoilent-leurs-projets-2018/",
+    "title": "Jeunes et engagés : les élèves du programme DéfiMonde dévoilent leurs projets 2018 – GES"
+  },
+  {
+    "route": "/nouvelles/portes-ouvertes-cisa-15-fevrier-2018/",
+    "title": "Portes ouvertes, le 15 février 2018 | Le Collégial international GES : pour se bâtir le meilleur avenir possible – GES"
+  },
+  {
+    "route": "/nouvelles/sainte-anne-accueille-les-meilleures-equipes-de-futsal-des-etats-unis/",
+    "title": "GES accueille les meilleures équipes de futsal des États-Unis – GES"
+  },
+  {
+    "route": "/nouvelles/une-grande-dame-nous-a-quittes-deces-de-soeur-jeannine-serres/",
+    "title": "Une grande dame nous a quittés : décès de sœur Jeannine Serres – GES"
+  },
+  {
+    "route": "/nouvelles/lexperience-vietnam-2017recit-dun-enseignant-choye-2/",
+    "title": "L’expérience Vietnam 2017Récit d’un enseignant choyé – GES"
+  },
+  {
+    "route": "/nouvelles/collegial-international-ouvre-ses-portes-le-11-novembre-2017/",
+    "title": "OSER VOIR LOIN – Le Collégial international GES ouvre ses portes, le 11 novembre – GES"
+  },
+  {
+    "route": "/nouvelles/le-college-sainte-anne-propose-des-formations-innovantes-aux-enseignants-du-quebec/",
+    "title": "Le GES propose des formations innovantes aux enseignants du Québec – GES"
+  },
+  {
+    "route": "/nouvelles/carl-edwin-michel-au-college-sainte-anne/",
+    "title": "L’entrepreneur et chroniqueur techno Carl-Edwin Michel au GES pour le dévoilement de 16 projets d’entreprise étudiants – GES"
+  },
+  {
+    "route": "/nouvelles/la-differenciation-2/",
+    "title": "La différenciation – GES"
+  },
+  {
+    "route": "/nouvelles/enseignant-de-lannee-pierre-thibault/",
+    "title": "Prix de l’enseignant de l’année pour Pierre Thibault! – GES"
+  },
+  {
+    "route": "/nouvelles/comprendre-et-developper-la-creativite-formation-2/",
+    "title": "Comprendre et développer la créativité – Formation – GES"
+  },
+  {
+    "route": "/nouvelles/lacademie-sainte-anne-inaugure-son-nouveau-terrain-synthetique/",
+    "title": "L’Académie GES inaugure son nouveau terrain synthétique – GES"
+  },
+  {
+    "route": "/nouvelles/fermette-poules-et-lapins-elisent-domicile-a-lacademie-sainte-anne/",
+    "title": "Fermette : poules et lapins élisent domicile à l’Académie GES ! – GES"
+  },
+  {
+    "route": "/nouvelles/portes-ouvertes-a-lacademie-sainte-anne-le-23-septembre-2017/",
+    "title": "Portes ouvertes à l’Académie GES le 23 septembre 2017 – GES"
+  },
+  {
+    "route": "/nouvelles/osons-lecole/",
+    "title": "Osons l’école! – GES"
+  },
+  {
+    "route": "/nouvelles/portes-ouvertes-le-16-septembre-2017/",
+    "title": "Portes ouvertes – le 16 septembre 2017 – GES"
+  },
+  {
+    "route": "/nouvelles/bonne-rentree/",
+    "title": "Bonne rentrée! – GES"
+  },
+  {
+    "route": "/nouvelles/bootcamp-pedagogie-creative/",
+    "title": "Bootcamp – Pédagogie créative – GES"
+  },
+  {
+    "route": "/nouvelles/etudiants-cisa-stages-2017/",
+    "title": "Les étudiants du CiSA racontent leurs expériences de stages – GES"
+  },
+  {
+    "route": "/nouvelles/cisa-flagfoot-feminin-rseq/",
+    "title": "Le CiSA aura son équipe de flag football féminin dans la RSEQ! – GES"
+  },
+  {
+    "route": "/nouvelles/enseigner-aux-filles/",
+    "title": "Enseigner aux filles – GES"
+  },
+  {
+    "route": "/nouvelles/enseigner-aux-garcons/",
+    "title": "Enseigner aux garçons – GES"
+  },
+  {
+    "route": "/nouvelles/introduction-a-la-pensee-design-conference-2/",
+    "title": "Introduction à la pensée design – Conférence – GES"
+  },
+  {
+    "route": "/nouvelles/donner-du-sang-ca-fait-du-bien-2017/",
+    "title": "Donner du sang : un geste qui fait du bien! – GES"
+  },
+  {
+    "route": "/nouvelles/500-aux-banques-alimentaires/",
+    "title": "Les élèves de l’Académie GES remettent 500 $ aux banques alimentaires – GES"
+  },
+  {
+    "route": "/nouvelles/cap-sur-lasie-defimonde/",
+    "title": "Cap sur l’Asie pour les élèves du programme DéfiMonde du GES ! – GES"
+  },
+  {
+    "route": "/nouvelles/congres2017lecolededemain/",
+    "title": "Plus de 200 personnes de tous les continents réunies au GES pour penser l’école de demain – GES"
+  },
+  {
+    "route": "/nouvelles/lacademie-saint-anne-instaure-un-nouveau-systeme-de-maisons-a-la-harry-potter/",
+    "title": "L’Académie GES instaure un nouveau système de maisons à la Harry Potter – GES"
+  },
+  {
+    "route": "/nouvelles/nouveautes-camp-estival-sainte-anne/",
+    "title": "Des nouveautés au camp estival du GES – GES"
+  },
+  {
+    "route": "/nouvelles/apprivoiser-francais-anglais-montreal/",
+    "title": "Un été pour apprivoiser le français ou l’anglais au cœur de Montréal, la ville des festivals! – GES"
+  },
+  {
+    "route": "/nouvelles/la-metacognition/",
+    "title": "La métacognition – GES"
+  },
+  {
+    "route": "/nouvelles/portes-ouvertes-cisa-2017/",
+    "title": "Bilinguisme, stage à l’étranger, milieu créatif : toutes les raisons sont bonnes pour étudier au Collégial international GES! – GES"
+  },
+  {
+    "route": "/nouvelles/comprendre-la-creativite-et-la-developper-formation/",
+    "title": "Comprendre la créativité et la développer – Formation – GES"
+  },
+  {
+    "route": "/nouvelles/journee-carboneutre-2016/",
+    "title": "Les élèves de GES participent à la lutte contre le réchauffement climatique dans le cadre d’une 4e Journée carboneutre – GES"
+  },
+  {
+    "route": "/nouvelles/vincent-riendeau-jo/",
+    "title": "Le plongeur et diplômé de GES, Vincent Riendeau, rencontre les élèves de  GES et fait un retour sur ses premiers Jeux Olympiques – GES"
+  },
+  {
+    "route": "/nouvelles/le-questionnement/",
+    "title": "Le questionnement – GES"
+  },
+  {
+    "route": "/nouvelles/cour-exterieure-maison-des-arts/",
+    "title": "Un lieu pour créer, se défouler et contempler… GES inaugure la cour extérieure de la Maison des arts – GES"
+  },
+  {
+    "route": "/nouvelles/place-a-la-robotique-et-a-la-programmation-a-lacademie/",
+    "title": "Place à la robotique et à la programmation dès la maternelle  à l’Académie GES! – GES"
+  },
+  {
+    "route": "/nouvelles/la-creativite-senseigne/",
+    "title": "À GES, oui, la créativité s’enseigne! – GES"
+  },
+  {
+    "route": "/nouvelles/si-javais-su-jaurais-pu/",
+    "title": "Si j’avais su, j’aurais pu… – GES"
+  },
+  {
+    "route": "/nouvelles/trekking-benefice/",
+    "title": "Un trekking-bénéfice jusqu’au Machu Picchu – GES"
+  },
+  {
+    "route": "/nouvelles/un-puits-qui-sauve-des-vies-a-haiti-grace-a-des-eleves-du-college-sainte-anne/",
+    "title": "Un puits qui sauve des vies à Haïti, grâce à des élèves du GES – GES"
+  },
+  {
+    "route": "/nouvelles/latelier-pierre-thibault-lecole-de-demain/",
+    "title": "L’Atelier Pierre Thibault | L’école de demain – GES"
+  },
+  {
+    "route": "/nouvelles/comment-donner-une-retroaction-efficace-aux-eleves/",
+    "title": "Comment donner une rétroaction efficace aux élèves – GES"
+  },
+  {
+    "route": "/nouvelles/portes-ouvertes-a-lacademie-sainte-anne-citoyennete-numerique-et-robotique-des-la-maternelle/",
+    "title": "Portes ouvertes à l’ASA – Citoyenneté numérique et robotique… dès la maternelle! – GES"
+  },
+  {
+    "route": "/nouvelles/devoirs-et-strategies-detude-efficaces/",
+    "title": "Devoirs et stratégies d’étude efficaces – GES"
+  },
+  {
+    "route": "/nouvelles/plateforme-linnovation-pedagogique/",
+    "title": "GES lance une plateforme d’échange sur l’innovation pédagogique – GES"
+  },
+  {
+    "route": "/nouvelles/le-president-directeur-general-du-college-sainte-anne-ugo-cavenaghi-honore-par-ladigesep/",
+    "title": "Le président-directeur général du GES, Ugo Cavenaghi,  honoré par l’ADIGESEP – GES"
+  },
+  {
+    "route": "/nouvelles/une-ecole-secondaire-qui-allie-audace-rigueur-et-esprit-novateur/",
+    "title": "Une école secondaire qui allie audace, rigueur et esprit novateur – GES"
+  },
+  {
+    "route": "/nouvelles/comment-aider-le-tiers-faible/",
+    "title": "Comment aider le tiers faible – GES"
+  },
+  {
+    "route": "/nouvelles/vincent-riendeau-termine-14e-en-demi-finale-en-plongeon-a-ses-premiers-jeux-olympiques/",
+    "title": "Vincent Riendeau termine 14e en demi-finale en plongeon à ses premiers Jeux olympiques! – GES"
+  },
+  {
+    "route": "/nouvelles/la-pedagogie-active/",
+    "title": "La pédagogie active – GES"
+  },
+  {
+    "route": "/nouvelles/oui-la-creativite-ca-senseigne/",
+    "title": "Oui! La créativité, ça s’enseigne! – GES"
+  },
+  {
+    "route": "/nouvelles/un-monde-en-changement/",
+    "title": "Un monde en changement – GES"
+  },
+  {
+    "route": "/nouvelles/partager-ses-decouvertes/",
+    "title": "De retour au Collégial, les étudiants du CiSA partagent leurs découvertes… – GES"
+  },
+  {
+    "route": "/nouvelles/sainte-anne-factry/",
+    "title": "Le GES, partenaire fondateur de la nouvelle école des sciences de la créativité de Montréal – GES"
+  },
+  {
+    "route": "/nouvelles/donner-du-sang-un-geste-qui-fait-du-bien/",
+    "title": "Donner du sang : un geste qui fait du bien! – GES"
+  },
+  {
+    "route": "/nouvelles/campagne-majeure-de-financement-de-la-fondation-sainte-anne/",
+    "title": "Campagne majeure de financement de la Fondation GES – GES"
+  },
+  {
+    "route": "/nouvelles/malek-dhane-laureat-2016-de-la-prestigieuse-bourse-morehead-cain/",
+    "title": "Malek Dhane, lauréat 2016 de la prestigieuse bourse Morehead Cain – GES"
+  },
+  {
+    "route": "/nouvelles/le-college-sainte-anne-favorisera-lentrepreneuriat-chez-les-jeunes-avec-la-mise-sur-pied-dun-incubateur-dentreprises-a-lachine/",
+    "title": "Le GES favorisera l’entrepreneuriat chez les jeunes avec la mise sur pied d’un incubateur d’entreprises à Lachine – GES"
+  },
+  {
+    "route": "/nouvelles/une-grande-annonce-a-lacademie-pour-sainte-anne-et-les-residants-de-dorval/",
+    "title": "Une grande annonce à l’Académie pour GES et les résidants de Dorval – GES"
+  },
+  {
+    "route": "/nouvelles/portes-ouvertes-au-collegial-international-sainte-anne-le-10-fevrier-une-immersion-dans-un-milieu-de-vie-insurpassable-pour-apprendre-et-se-developper/",
+    "title": "Portes ouvertes au Collégial international GES, le 10 février :  Une immersion dans un milieu de vie insurpassable pour apprendre et se développer – GES"
+  },
+  {
+    "route": "/nouvelles/trois-prix-design-taktik-design-academie/",
+    "title": "Trois prix de design pour Taktik Design et l’Académie GES – GES"
+  },
+  {
+    "route": "/nouvelles/des-projets-internationaux-pour-developper-lengagement-citoyen-chez-les-jeunes-au-secondaire/",
+    "title": "Des projets internationaux pour développer l’engagement citoyen chez les jeunes au secondaire – GES"
+  },
+  {
+    "route": "/nouvelles/journee-carboneutre-la-classe-a-la-maison-pour-menager-la-planete/",
+    "title": "Journée carboneutre – La classe à la maison pour ménager la planète… – GES"
+  },
+  {
+    "route": "/nouvelles/le-collegial-international-sainte-anne-sassocie-a-lindustrie-creative-de-montreal/",
+    "title": "Le Collégial international GES s’associe à l’industrie créative de Montréal – GES"
+  },
+  {
+    "route": "/nouvelles/danielle-gabrielle-roy-a-la-tete-de-la-fondation-2/",
+    "title": "Danielle Gabrielle Roy à la tête de la Fondation – GES"
+  },
+  {
+    "route": "/nouvelles/lacademie-sainte-anne-reinvente-lecole/",
+    "title": "L’Académie GES réinvente l’école – GES"
+  },
+  {
+    "route": "/nouvelles/les-eleves-de-sainte-anne-courent-et-recueillent-la-somme-de-66-611-pour-sainte-justine/",
+    "title": "Les élèves de GES courent et recueillent la somme de 66 611 $ pour Sainte-Justine ! – GES"
+  },
+  {
+    "route": "/nouvelles/une-journee-decole-a-la-maison-pour-le-bien-de-la-planete/",
+    "title": "Une journée d’école à la maison pour le bien de la planète – GES"
+  },
+  {
+    "route": "/nouvelles/repenser-lecole-avec-le-cours-de-demain/",
+    "title": "Repenser l’école avec le Cours de demain – GES"
+  },
+  {
+    "route": "/nouvelles/accueillez-le-printemps-en-faisant-un-don-de-sang/",
+    "title": "Accueillez le printemps en faisant un don de sang! – GES"
+  },
+  {
+    "route": "/nouvelles/aide-financiere-de-plus-de-458-000-pour-le-college-sainte-anne/",
+    "title": "Aide financière de plus de 458 000 $ pour le GES – GES"
+  },
+  {
+    "route": "/nouvelles/le-camp-estival-du-college-sainte-anne/",
+    "title": "Le camp estival du GES… – GES"
+  },
+  {
+    "route": "/nouvelles/sainte-anne-adopte-une-nouvelle-image/",
+    "title": "GES adopte une nouvelle image – GES"
+  },
+  {
+    "route": "/innovation/osons-ia-a-lecole/",
+    "title": "Osons l’IA à l’école – GES"
+  },
+  {
+    "route": "/nous-joindre/",
+    "title": "Nous joindre – GES"
+  },
+  {
+    "route": "/innovation/publications/",
+    "title": "Publications – GES"
+  },
+  {
+    "route": "/osons-ecole/osons-la-suite/",
+    "title": "Osons la suite – GES"
+  },
+  {
+    "route": "/experience-sainte-anne/",
+    "title": "Expérience GES – GES"
+  },
+  {
+    "route": "/osons-ecole/",
+    "title": "Osons l’école – GES"
+  },
+  {
+    "route": "/innovation/ecoles-partenaires/",
+    "title": "Écoles partenaires – GES"
+  },
+  {
+    "route": "/innovation/articles-de-presse/",
+    "title": "Articles de presse – GES"
+  },
+  {
+    "route": "/innovation/emilia/",
+    "title": "Emilia – GES"
+  },
+  {
+    "route": "/innovation/intelligence-artificielle/",
+    "title": "Intelligence artificielle – GES"
+  },
+  {
+    "route": "/innovation/innovation-pedagogique/",
+    "title": "Innovation pédagogique – GES"
+  },
+  {
+    "route": "/qui-sommes-nous/lequipe/",
+    "title": "L’équipe – GES"
+  },
+  {
+    "route": "/innovation/",
+    "title": "Innovation – GES"
+  },
+  {
+    "route": "/qui-sommes-nous/vision-sainte-anne/",
+    "title": "Vision GES – GES"
+  },
+  {
+    "route": "/qui-sommes-nous/",
+    "title": "Qui sommes-nous – GES"
+  },
+  {
+    "route": "/communiques/",
+    "title": "Communiqués – GES"
+  },
+  {
+    "route": "/publications/",
+    "title": "Articles de presse – GES"
+  },
+  {
+    "route": "/politique-de-confidentialite/",
+    "title": "Politique de confidentialité – GES"
+  },
+  {
+    "route": "/nouvelles/category/guides/",
+    "title": "Communiqués – GES"
+  },
+  {
+    "route": "/nouvelles/category/innovation/",
+    "title": "Communiqués – GES"
+  },
+  {
+    "route": "/osons-la-suite/",
+    "title": "Osons la suite – GES"
+  },
+  {
+    "route": "/nouvelles/category/non-classifiee/",
+    "title": "Communiqués – GES"
+  },
+  {
+    "route": "/nouvelles/category/sainte-anne/",
+    "title": "Communiqués – GES"
+  },
+  {
+    "route": "/fondation/",
+    "title": "Accueil | Fondation GES"
+  },
+  {
+    "route": "/carrieres/",
+    "title": "Carrières | GES"
+  }
+]

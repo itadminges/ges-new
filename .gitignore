@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+react-app/dist/
+
+# Backups / temp
+*.bak
+*.log
+.DS_Store
+**/.DS_Store
