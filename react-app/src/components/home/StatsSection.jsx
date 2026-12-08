@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ABOUT_COPY, GES_STATS } from '../../data/gesData';
+import { GES_STATS } from '../../data/gesData';
 
 export function StatsSection() {
   return (
@@ -14,7 +14,6 @@ export function StatsSection() {
                     className="c-standout-diagonal_circle_inner is-inview"
                     data-scroll
                     data-scroll-css-progress
-                    style={{ '--progress': '1' }}
                   >
                     <svg
                       className="c-standout-diagonal_circle_svg max-sm:hidden"
@@ -56,21 +55,14 @@ export function StatsSection() {
             </div>
           </div>
           <div className="grid gap-gutter grid-cols-2 sm:grid-cols-12 gap-y-fluid-lg">
-            <div className="col-span-2 sm:col-start-2 sm:col-end-12 lg:col-start-3 lg:col-end-11 flex flex-col gap-fluid-sm">
-              <p className="body-lg text-navy-300 text-center" style={{ lineHeight: 1.7 }}>
-                {ABOUT_COPY.introShort}
-              </p>
-              <p className="body-sm text-navy-200 text-center" style={{ lineHeight: 1.7 }}>
-                {ABOUT_COPY.introFamily}
-              </p>
-            </div>
+            <div className="col-span-2 sm:col-start-8 lg:col-start-10 sm:col-end-13 flex flex-col gap-fluid-lg"></div>
           </div>
         </div>
       </div>
 
       <div
         className="c-standout-statistic_inner has-sticky-active is-inview"
-        style={{ '--items-count': GES_STATS.length, '--progress': '1' }}
+        style={{ '--items-count': GES_STATS.length }}
         data-scroll
         data-scroll-css-progress
         data-scroll-ignore-fold
@@ -81,13 +73,6 @@ export function StatsSection() {
               {GES_STATS.map((stat, idx) => (
                 <div className="c-standout-statistic_item" key={idx}>
                   <div className="c-standout-statistic_card">
-                    <img
-                      src={stat.icon}
-                      alt={stat.alt}
-                      width="56"
-                      height="56"
-                      style={{ width: '56px', height: '56px', objectFit: 'contain', marginBottom: '0.75rem' }}
-                    />
                     <div className="c-standout-statistic_label">{stat.label}</div>
                     <div className="c-standout-statistic_description">{stat.description}</div>
                   </div>
@@ -96,32 +81,13 @@ export function StatsSection() {
             </div>
           </div>
           <div className="c-standout-statistic_buttons">
-            <div className="flex flex-wrap justify-center gap-4">
+            <div>
               <Link
                 className="c-button -large -default theme-collegial:button-navy-accent -with-icon"
                 to="/about"
               >
                 <span className="c-button_inner">
-                  <span className="c-button_label">Read More About GES</span>
-                  <span className="c-button_icon -default">
-                    <span className="c-icon c-button_icon_svg">
-                      <svg className="svg-arrow-right" aria-hidden="true">
-                        <use href="/wp-content/themes/csa-common/dist/sprite-2IzF-u6E.svg#arrow-right" />
-                      </svg>
-                    </span>
-                  </span>
-                  <span className="c-button_icon -hover">
-                    <span className="c-icon c-button_icon_svg">
-                      <svg className="svg-arrow-right" aria-hidden="true">
-                        <use href="/wp-content/themes/csa-common/dist/sprite-2IzF-u6E.svg#arrow-right" />
-                      </svg>
-                    </span>
-                  </span>
-                </span>
-              </Link>
-              <Link className="c-button -large -grey -with-icon" to="/partner">
-                <span className="c-button_inner">
-                  <span className="c-button_label">Partner With Us</span>
+                  <span className="c-button_label">About GES</span>
                   <span className="c-button_icon -default">
                     <span className="c-icon c-button_icon_svg">
                       <svg className="svg-arrow-right" aria-hidden="true">

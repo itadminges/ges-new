@@ -1,13 +1,15 @@
 import { useEffect } from 'react';
 import { HeroSection } from './home/HeroSection';
 import { StatsSection } from './home/StatsSection';
-import { ChairmanSection } from './home/ChairmanSection';
 import { SchoolsSection } from './home/SchoolsSection';
 import { NewsCarouselSection } from './home/NewsCarouselSection';
 import { ExperienceSection } from './home/ExperienceSection';
 import { CareersSection } from './home/CareersSection';
+import { useScrollProgress } from '../utils/useScrollProgress';
 
 export function HomePage() {
+  useScrollProgress('home');
+
   useEffect(() => {
     document.title = 'GES Quality Education | Leading Private Education Group in Oman';
     document.body.className =
@@ -21,7 +23,6 @@ export function HomePage() {
       <HeroSection />
       <div className="c-attachment">
         <StatsSection />
-        <ChairmanSection />
         <SchoolsSection />
         <NewsCarouselSection />
         <ExperienceSection />
