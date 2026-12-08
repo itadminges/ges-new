@@ -1,9 +1,9 @@
 import { useEffect } from 'react';
 import { HeroSection } from './home/HeroSection';
+import { AboutIntroSection } from './home/AboutIntroSection';
 import { StatsSection } from './home/StatsSection';
 import { SchoolsSection } from './home/SchoolsSection';
 import { NewsCarouselSection } from './home/NewsCarouselSection';
-import { ExperienceSection } from './home/ExperienceSection';
 import { CareersSection } from './home/CareersSection';
 import { useScrollProgress } from '../utils/useScrollProgress';
 
@@ -22,10 +22,10 @@ export function HomePage() {
     <main className="relative transition-inner">
       <HeroSection />
       <div className="c-attachment">
+        <AboutIntroSection />
         <StatsSection />
         <SchoolsSection />
         <NewsCarouselSection />
-        <ExperienceSection />
         <CareersSection />
       </div>
     </main>

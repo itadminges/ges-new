@@ -2,17 +2,37 @@ import { useEffect, useState } from 'react';
 import { GES_SITE } from '../data/gesData';
 import { PageHero } from '../components/PageHero';
 
+const INQUIRY_TYPES = ['Meeting Request', 'Question', 'Suggestion', 'Complaint'];
+
+const EMPTY = {
+  name: '',
+  email: '',
+  mobile: '',
+  type: 'Meeting Request',
+  date: '',
+  from: '09:30',
+  to: '11:00',
+  message: '',
+};
+
+function buildMailto(f) {
+  const lines = [
+    `Name: ${f.name}`,
+    `Email: ${f.email}`,
+    f.mobile && `Mobile: ${f.mobile}`,
+    `Inquiry: ${f.type}`,
+    f.type === 'Meeting Request' && f.date && `Preferred date: ${f.date}, ${f.from}–${f.to}`,
+    '',
+    f.message,
+  ].filter((l) => typeof l === 'string');
+  const subject = `${f.type} – ${f.name}`;
+  return `${GES_SITE.contact.emailHref}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
+}
+
 export function ContactPage() {
-  const [name, setName] = useState('');
-  const [email, setEmail] = useState('');
-  const [mobile, setMobile] = useState('');
-  const [inquiryType, setInquiryType] = useState('Meeting Request');
-  const [meetingDate, setMeetingDate] = useState('');
-  const [timeFrom, setTimeFrom] = useState('09:30');
-  const [timeTo, setTimeTo] = useState('11:00');
-  const [message, setMessage] = useState('');
-  const [submitted, setSubmitted] = useState(false);
+  const [form, setForm] = useState(EMPTY);
   const [error, setError] = useState('');
+  const [sent, setSent] = useState(false);
 
   useEffect(() => {
     document.title = 'Contact Us | Global Education Services Company Muscat, Oman';
@@ -21,381 +41,170 @@ export function ContactPage() {
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
 
+  const set = (key) => (e) => setForm((f) => ({ ...f, [key]: e.target.value }));
+
   const handleSubmit = (e) => {
     e.preventDefault();
-    if (!name.trim() || !email.trim() || !message.trim()) {
-      setError('Please fill in all required fields (Name, Email, and Message).');
+    if (!form.name.trim() || !form.email.trim() || !form.message.trim()) {
+      setError('Please fill in your name, email and message.');
       return;
     }
     setError('');
-    setSubmitted(true);
-    setName('');
-    setEmail('');
-    setMobile('');
-    setMeetingDate('');
-    setMessage('');
+    window.location.href = buildMailto(form);
+    setSent(true);
   };
+
+  const { address, contact, social } = GES_SITE;
 
   return (
     <main className="relative transition-inner">
       <PageHero
         breadcrumbs={[{ label: 'Contact Us' }]}
-        title="24/7 Effective"
-        emphasis="Support"
-        subtitle="Connect with Global Education Services Company in Muscat, Oman for school admissions, partnership inquiries, meeting requests, or general support."
-        variant="-light"
+        title="Contact"
+        emphasis="Us"
+        subtitle="Reach Global Education Services Company in Muscat, Oman for meetings, partnerships, admissions or general questions."
+        backgroundImage="/assets/img/project-1.jpg"
       />
 
       <div className="c-attachment">
-        {/* Contact Tiles Grid */}
-        <div className="container mt-fluid-xl mb-fluid-2xl">
-          <div className="grid gap-gutter sm:grid-cols-2">
-            <div className="@container">
-              <div className="c-tile-content is-inview" data-scroll>
-                <div className="c-tile-content_inner">
-                  <div className="c-tile-content_slot_title">
-                    <h2 className="c-tile-content_title">Headquarters Address</h2>
-                  </div>
-                  <div className="c-tile-content_group">
-                    <div className="c-tile-content_slot_text">
-                      <div className="c-wysiwyg -text-small">
-                        <p>
-                          Global Education Services Company (GES)<br />
-                          {GES_SITE.address.poBox}, {GES_SITE.address.area}<br />
-                          {GES_SITE.address.postalCode}, {GES_SITE.address.city}, {GES_SITE.address.country}
-                        </p>
-                      </div>
-                    </div>
-                    <div className="c-tile-content_slot_cta">
-                      <a
-                        className="c-button -grey -large -with-icon"
-                        href={GES_SITE.address.mapsUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        <span className="c-button_inner">
-                          <span className="c-button_label">Directions on Google Maps</span>
-                          <span className="c-button_icon -default">
-                            <span className="c-icon c-button_icon_svg">
-                              <svg className="svg-arrow-external" aria-hidden="true">
-                                <use href="/wp-content/themes/csa-common/dist/sprite-2IzF-u6E.svg#arrow-external" />
-                              </svg>
-                            </span>
-                          </span>
-                        </span>
+        <section className="ges-section container" aria-labelledby="contact-title">
+          <div className="ges-contact">
+            {/* Details */}
+            <div className="ges-contact_info">
+              <p className="ges-section_eyebrow">Get in touch</p>
+              <h2 id="contact-title" className="ges-section_title">
+                We&rsquo;re here to help
+              </h2>
+
+              <ul className="ges-contact_list">
+                <li>
+                  <span className="ges-contact_label">Office</span>
+                  <p>
+                    Global Education Services Company (GES)
+                    <br />
+                    {address.poBox}, {address.area}
+                    <br />
+                    {address.postalCode}, {address.city}, {address.country}
+                  </p>
+                  <a href={address.mapsUrl} target="_blank" rel="noopener noreferrer">
+                    Get directions ↗
+                  </a>
+                </li>
+                <li>
+                  <span className="ges-contact_label">Phone</span>
+                  <a className="ges-contact_big" href={contact.phoneHref}>
+                    {contact.phone}
+                  </a>
+                </li>
+                <li>
+                  <span className="ges-contact_label">Email</span>
+                  <a className="ges-contact_big" href={contact.emailHref}>
+                    {contact.email}
+                  </a>
+                </li>
+                <li>
+                  <span className="ges-contact_label">Office hours</span>
+                  <p>
+                    Sunday – Thursday, 7:30 AM – 3:30 PM
+                    <br />
+                    Closed Friday &amp; Saturday
+                  </p>
+                </li>
+                <li>
+                  <span className="ges-contact_label">Follow us</span>
+                  <div className="ges-contact_social">
+                    {social.map((s) => (
+                      <a key={s.name} href={s.href} target="_blank" rel="noopener noreferrer">
+                        {s.name}
                       </a>
-                    </div>
+                    ))}
                   </div>
-                </div>
-                <div className="c-tile-content_bg theme-collegial:theme-primary:bg-[var(--color-navy-50)]"></div>
-              </div>
+                </li>
+              </ul>
             </div>
 
-            <div className="@container">
-              <div className="c-tile-content is-inview" data-scroll>
-                <div className="c-tile-content_inner">
-                  <div className="c-tile-content_slot_title flex items-center gap-3">
-                    <img src="/assets/img/dialing.png" alt="Phone" width="28" height="28" />
-                    <h2 className="c-tile-content_title">Call Us</h2>
-                  </div>
-                  <div className="c-tile-content_group">
-                    <div className="c-tile-content_slot_text">
-                      <div className="c-wysiwyg -text-small">
-                        <p>{GES_SITE.contact.hours}</p>
-                      </div>
-                    </div>
-                    <div className="c-tile-content_slot_cta">
-                      <a className="c-button -grey -large -with-icon" href={GES_SITE.contact.phoneHref}>
-                        <span className="c-button_inner">
-                          <span className="c-button_label">{GES_SITE.contact.phone}</span>
-                          <span className="c-button_icon -default">
-                            <span className="c-icon c-button_icon_svg">
-                              <svg className="svg-arrow-right" aria-hidden="true">
-                                <use href="/wp-content/themes/csa-common/dist/sprite-2IzF-u6E.svg#arrow-right" />
-                              </svg>
-                            </span>
-                          </span>
-                        </span>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-                <div className="c-tile-content_bg theme-collegial:theme-primary:bg-[var(--color-navy-50)]"></div>
-              </div>
-            </div>
+            {/* Form */}
+            <form className="ges-form" onSubmit={handleSubmit} noValidate>
+              <h3 className="ges-form_title">Send us a message</h3>
 
-            <div className="@container">
-              <div className="c-tile-content is-inview" data-scroll>
-                <div className="c-tile-content_inner">
-                  <div className="c-tile-content_slot_title flex items-center gap-3">
-                    <img src="/assets/img/mailing.png" alt="Email" width="28" height="28" />
-                    <h2 className="c-tile-content_title">General &amp; Partnership Inquiries</h2>
-                  </div>
-                  <div className="c-tile-content_group">
-                    <div className="c-tile-content_slot_text">
-                      <div className="c-wysiwyg -text-small">
-                        <p>Reach our administration, admissions, and partnership office directly via email.</p>
-                      </div>
-                    </div>
-                    <div className="c-tile-content_slot_cta">
-                      <a className="c-button -grey -large -with-icon" href={GES_SITE.contact.emailHref}>
-                        <span className="c-button_inner">
-                          <span className="c-button_label">{GES_SITE.contact.email}</span>
-                          <span className="c-button_icon -default">
-                            <span className="c-icon c-button_icon_svg">
-                              <svg className="svg-arrow-right" aria-hidden="true">
-                                <use href="/wp-content/themes/csa-common/dist/sprite-2IzF-u6E.svg#arrow-right" />
-                              </svg>
-                            </span>
-                          </span>
-                        </span>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-                <div className="c-tile-content_bg theme-collegial:theme-primary:bg-[var(--color-navy-50)]"></div>
-              </div>
-            </div>
-
-            <div className="@container">
-              <div className="c-tile-content is-inview" data-scroll>
-                <div className="c-tile-content_inner">
-                  <div className="c-tile-content_slot_title">
-                    <h2 className="c-tile-content_title">Follow GES Official Channels</h2>
-                  </div>
-                  <div className="c-tile-content_group">
-                    <div className="c-tile-content_slot_text">
-                      <div className="c-wysiwyg -text-small">
-                        <p>Stay connected with campus life, student achievements, and corporate announcements.</p>
-                      </div>
-                    </div>
-                    <div className="c-tile-content_slot_cta flex flex-wrap gap-2">
-                      {GES_SITE.social.map((item) => (
-                        <a
-                          key={item.name}
-                          className="c-button -grey -small"
-                          href={item.href}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          <span className="c-button_inner">
-                            <span className="c-button_label">{item.name}</span>
-                          </span>
-                        </a>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-                <div className="c-tile-content_bg theme-collegial:theme-primary:bg-[var(--color-navy-50)]"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Interactive Inquiry & Meeting Request Form */}
-        <div className="container my-fluid-2xl">
-          <form
-            onSubmit={handleSubmit}
-            className="c-card-background -rounded p-8 md:p-12 max-w-4xl mx-auto"
-            style={{ backgroundColor: '#ffffff', boxShadow: '0 14px 44px rgba(15, 23, 42, 0.08)' }}
-          >
-            <h2 className="heading-lg text-navy-300 text-center mb-8">Get In Touch</h2>
-
-            {submitted && (
-              <div
-                style={{
-                  backgroundColor: '#dcfce7',
-                  color: '#166534',
-                  padding: '1rem 1.25rem',
-                  borderRadius: '12px',
-                  marginBottom: '1.5rem',
-                  border: '1px solid #bbf7d0',
-                }}
-              >
-                <strong>Submission Successfully Received!</strong>
-                <p className="body-sm mt-1">
-                  Thank you. Your inquiry has been recorded for the GES Administration team.
+              {sent && (
+                <p className="ges-form_note -ok" role="status">
+                  Your email app should now open with your message ready to send to {contact.email}. If it didn&rsquo;t,
+                  email us directly at <a href={contact.emailHref}>{contact.email}</a>.
                 </p>
-              </div>
-            )}
+              )}
+              {error && (
+                <p className="ges-form_note -error" role="alert">
+                  {error}
+                </p>
+              )}
 
-            {error && (
-              <div
-                style={{
-                  backgroundColor: '#fee2e2',
-                  color: '#991b1b',
-                  padding: '0.85rem 1.25rem',
-                  borderRadius: '12px',
-                  marginBottom: '1.5rem',
-                }}
-              >
-                {error}
+              <div className="ges-form_grid">
+                <label>
+                  <span>Full name *</span>
+                  <input type="text" value={form.name} onChange={set('name')} placeholder="Your full name" required />
+                </label>
+                <label>
+                  <span>Email address *</span>
+                  <input type="email" value={form.email} onChange={set('email')} placeholder="name@example.com" required />
+                </label>
+                <label>
+                  <span>Mobile number</span>
+                  <input type="tel" value={form.mobile} onChange={set('mobile')} placeholder="+968 …" />
+                </label>
+                <label>
+                  <span>Inquiry type</span>
+                  <select value={form.type} onChange={set('type')}>
+                    {INQUIRY_TYPES.map((t) => (
+                      <option key={t}>{t}</option>
+                    ))}
+                  </select>
+                </label>
               </div>
-            )}
 
-            <div className="grid sm:grid-cols-2 gap-5 mb-5">
-              <div>
-                <label htmlFor="fullName" className="body-xs text-navy-300 block mb-2" style={{ fontWeight: 600 }}>
-                  Full Name *
-                </label>
-                <input
-                  id="fullName"
-                  type="text"
-                  required
-                  value={name}
-                  onChange={(e) => setName(e.target.value)}
-                  placeholder="Your full name"
-                  className="w-full"
-                  style={{ padding: '0.75rem 1rem', borderRadius: '10px', border: '1px solid #cbd5e1' }}
-                />
-              </div>
-              <div>
-                <label htmlFor="email" className="body-xs text-navy-300 block mb-2" style={{ fontWeight: 600 }}>
-                  Email Address *
-                </label>
-                <input
-                  id="email"
-                  type="email"
-                  required
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  placeholder="name@example.com"
-                  className="w-full"
-                  style={{ padding: '0.75rem 1rem', borderRadius: '10px', border: '1px solid #cbd5e1' }}
-                />
-              </div>
-              <div>
-                <label htmlFor="mobile" className="body-xs text-navy-300 block mb-2" style={{ fontWeight: 600 }}>
-                  Mobile Number
-                </label>
-                <input
-                  id="mobile"
-                  type="tel"
-                  value={mobile}
-                  onChange={(e) => setMobile(e.target.value)}
-                  placeholder="+968 ..."
-                  className="w-full"
-                  style={{ padding: '0.75rem 1rem', borderRadius: '10px', border: '1px solid #cbd5e1' }}
-                />
-              </div>
-              <div>
-                <label htmlFor="inquiryType" className="body-xs text-navy-300 block mb-2" style={{ fontWeight: 600 }}>
-                  Inquiry Category
-                </label>
-                <select
-                  id="inquiryType"
-                  value={inquiryType}
-                  onChange={(e) => setInquiryType(e.target.value)}
-                  className="w-full"
-                  style={{ padding: '0.75rem 1rem', borderRadius: '10px', border: '1px solid #cbd5e1', background: '#fff' }}
-                >
-                  <option value="Meeting Request">Meeting Request</option>
-                  <option value="Complaint">Complaint</option>
-                  <option value="Suggestion">Suggestion</option>
-                  <option value="Question">Question</option>
-                </select>
-              </div>
-            </div>
-
-            {inquiryType === 'Meeting Request' && (
-              <div
-                className="grid sm:grid-cols-3 gap-4 mb-5 p-4"
-                style={{ backgroundColor: '#f8fafc', borderRadius: '12px', border: '1px solid #e2e8f0' }}
-              >
-                <div>
-                  <label htmlFor="meetingDate" className="body-xs text-navy-300 block mb-1" style={{ fontWeight: 600 }}>
-                    Preferred Date
+              {form.type === 'Meeting Request' && (
+                <div className="ges-form_grid -three">
+                  <label>
+                    <span>Preferred date</span>
+                    <input type="date" value={form.date} onChange={set('date')} />
                   </label>
-                  <input
-                    id="meetingDate"
-                    type="date"
-                    value={meetingDate}
-                    onChange={(e) => setMeetingDate(e.target.value)}
-                    className="w-full"
-                    style={{ padding: '0.6rem 0.75rem', borderRadius: '8px', border: '1px solid #cbd5e1' }}
-                  />
-                </div>
-                <div>
-                  <label htmlFor="timeFrom" className="body-xs text-navy-300 block mb-1" style={{ fontWeight: 600 }}>
-                    From
+                  <label>
+                    <span>From</span>
+                    <input type="time" min="09:00" max="14:30" value={form.from} onChange={set('from')} />
                   </label>
-                  <input
-                    id="timeFrom"
-                    type="time"
-                    min="09:00"
-                    max="14:30"
-                    value={timeFrom}
-                    onChange={(e) => setTimeFrom(e.target.value)}
-                    className="w-full"
-                    style={{ padding: '0.6rem 0.75rem', borderRadius: '8px', border: '1px solid #cbd5e1' }}
-                  />
-                </div>
-                <div>
-                  <label htmlFor="timeTo" className="body-xs text-navy-300 block mb-1" style={{ fontWeight: 600 }}>
-                    To
+                  <label>
+                    <span>To</span>
+                    <input type="time" min="09:30" max="15:00" value={form.to} onChange={set('to')} />
                   </label>
-                  <input
-                    id="timeTo"
-                    type="time"
-                    min="09:30"
-                    max="15:00"
-                    value={timeTo}
-                    onChange={(e) => setTimeTo(e.target.value)}
-                    className="w-full"
-                    style={{ padding: '0.6rem 0.75rem', borderRadius: '8px', border: '1px solid #cbd5e1' }}
-                  />
                 </div>
-              </div>
-            )}
+              )}
 
-            <div className="mb-6">
-              <label htmlFor="message" className="body-xs text-navy-300 block mb-2" style={{ fontWeight: 600 }}>
-                Your Message *
+              <label className="ges-form_full">
+                <span>Message *</span>
+                <textarea rows={5} value={form.message} onChange={set('message')} placeholder="How can we help you?" required />
               </label>
-              <textarea
-                id="message"
-                rows={5}
-                required
-                value={message}
-                onChange={(e) => setMessage(e.target.value)}
-                placeholder="How can we assist you?"
-                className="w-full"
-                style={{ padding: '0.75rem 1rem', borderRadius: '10px', border: '1px solid #cbd5e1' }}
-              />
-            </div>
 
-            <div className="text-center">
-              <button type="submit" className="c-button -navy -large -with-icon">
-                <span className="c-button_inner">
-                  <span className="c-button_label">Send Inquiry</span>
-                  <span className="c-button_icon -default">
-                    <span className="c-icon c-button_icon_svg">
-                      <svg className="svg-arrow-right" aria-hidden="true">
-                        <use href="/wp-content/themes/csa-common/dist/sprite-2IzF-u6E.svg#arrow-right" />
-                      </svg>
-                    </span>
-                  </span>
-                </span>
+              <button type="submit" className="ges-btn -dark">
+                Send message <span aria-hidden="true">→</span>
               </button>
-            </div>
-          </form>
-        </div>
+            </form>
+          </div>
+        </section>
 
-        {/* Muscat Map */}
-        <div className="my-fluid-xl container">
-          <div className="rounded-fluid-lg overflow-hidden">
+        <section className="ges-section container" aria-label="Map">
+          <div className="ges-map">
             <iframe
-              src={GES_SITE.address.embedUrl}
+              src={address.embedUrl}
               width="100%"
-              height="520"
+              height="440"
               style={{ border: 0 }}
               allowFullScreen
               loading="lazy"
-              title="Global Education Services Company (GES) Location Map"
+              title="Global Education Services Company (GES) location map"
               referrerPolicy="no-referrer-when-downgrade"
             />
           </div>
-        </div>
+        </section>
       </div>
     </main>
   );

@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { OPERATIONAL_MODULES, OPERATIONAL_PILLARS } from '../data/gesData';
 import { PageHero } from '../components/PageHero';
+import { FeatureRows } from '../components/FeatureRows';
 
 export function OperationalPage() {
   useEffect(() => {
@@ -101,44 +102,23 @@ export function OperationalPage() {
           </div>
         </div>
 
-        {/* 4 Core Operational Pillars as Sticky Panels */}
-        <div data-layout="sticky_panels" className="c-sticky-panels mt-fluid-2xl">
-          {OPERATIONAL_PILLARS.map((pillar, idx) => (
-            <div className="c-sticky-panels_item" id={pillar.id} style={{ '--index': idx + 1 }} key={pillar.id}>
-              <div className="c-sticky-panels_inner">
-                <div>
-                  <h2 className="c-sticky-panels_title">{pillar.title}</h2>
-                </div>
-                <div className="c-sticky-panels_content">
-                  <div className="c-wysiwyg -text-large">
-                    <p>{pillar.desc}</p>
-                  </div>
-                </div>
-                <div className="c-sticky-panels_img">
-                  <figure
-                    className="c-image c-sticky-panels_mask -lazy-load -cover is-loaded"
-                    style={{ '--aspect-ratio': '600/446' }}
-                  >
-                    <picture className="c-image_inner">
-                      <img
-                        width="600"
-                        height="446"
-                        className="c-image_img"
-                        alt={pillar.title}
-                        src={pillar.img}
-                        style={{ objectPosition: '50% 50%', objectFit: 'cover' }}
-                      />
-                    </picture>
-                  </figure>
-                </div>
-              </div>
-              <div className={`c-sticky-panels_background || c-notebook-background ${idx % 2 === 1 ? '-alternate' : ''}`}>
-                <div className="c-notebook-background_hole"></div>
-                <div className="c-notebook-background_fill"></div>
-              </div>
+        {/* 4 Core Operational Models */}
+        <section className="ges-section container">
+          <div className="ges-section_head">
+            <div>
+              <p className="ges-section_eyebrow">How we work</p>
+              <h2 className="ges-section_title">Four operational models</h2>
             </div>
-          ))}
-        </div>
+          </div>
+          <FeatureRows
+            items={OPERATIONAL_PILLARS.map((p) => ({
+              id: p.id,
+              title: p.title.charAt(0) + p.title.slice(1).toLowerCase().replace('(ppp)', '(PPP)'),
+              text: p.desc,
+              image: p.img,
+            }))}
+          />
+        </section>
       </div>
     </main>
   );

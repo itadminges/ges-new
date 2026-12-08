@@ -128,7 +128,7 @@ export function Header({ searchIndex = [] }) {
 
   return (
     <header ref={headerRef}>
-      <div className="c-header theme-primary">
+      <div className="c-header theme-light">
         <div className="skip-content">
           <a className="c-button-split -default -with-icon" href="#page-heading">
             <span className="c-button-split_label">Skip to main content</span>

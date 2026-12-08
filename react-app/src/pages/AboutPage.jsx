@@ -9,6 +9,7 @@ import {
   VISION_PILLARS,
 } from '../data/gesData';
 import { PageHero } from '../components/PageHero';
+import { FeatureRows } from '../components/FeatureRows';
 
 export function AboutPage({ focusSection = 'about' }) {
   const [selectedSchool, setSelectedSchool] = useState(null);
@@ -102,44 +103,22 @@ export function AboutPage({ focusSection = 'about' }) {
           </div>
         </div>
 
-        {/* Sticky Panels: Vision, Mission, Values, Innovation */}
-        <div id="vision" data-layout="sticky_panels" className="c-sticky-panels">
-          {VISION_PILLARS.map((panel, idx) => (
-            <div className="c-sticky-panels_item" style={{ '--index': idx + 1 }} key={panel.title}>
-              <div className="c-sticky-panels_inner">
-                <div>
-                  <h2 className="c-sticky-panels_title">{panel.title}</h2>
-                </div>
-                <div className="c-sticky-panels_content">
-                  <div className="c-wysiwyg -text-large">
-                    <p>{panel.content}</p>
-                  </div>
-                </div>
-                <div className="c-sticky-panels_img">
-                  <figure
-                    className="c-image c-sticky-panels_mask -lazy-load -cover is-loaded"
-                    style={{ '--aspect-ratio': '600/446' }}
-                  >
-                    <picture className="c-image_inner">
-                      <img
-                        width="600"
-                        height="446"
-                        className="c-image_img"
-                        alt={panel.title}
-                        src={panel.image}
-                        style={{ objectPosition: '50% 50%', objectFit: 'cover' }}
-                      />
-                    </picture>
-                  </figure>
-                </div>
-              </div>
-              <div className={`c-sticky-panels_background || c-notebook-background ${idx % 2 === 1 ? '-alternate' : ''}`}>
-                <div className="c-notebook-background_hole"></div>
-                <div className="c-notebook-background_fill"></div>
-              </div>
+        {/* Vision, Mission, Innovation */}
+        <section id="vision" className="ges-section container">
+          <div className="ges-section_head">
+            <div>
+              <p className="ges-section_eyebrow">What drives us</p>
+              <h2 className="ges-section_title">Vision, mission &amp; innovation</h2>
             </div>
-          ))}
-        </div>
+          </div>
+          <FeatureRows
+            items={VISION_PILLARS.filter((p) => !p.title.startsWith('Values')).map((p) => ({
+              title: p.title,
+              text: p.content,
+              image: p.image,
+            }))}
+          />
+        </section>
 
         {/* ELEVATE Framework Breakdown */}
         <div className="container my-fluid-2xl">
@@ -147,7 +126,7 @@ export function AboutPage({ focusSection = 'about' }) {
             <span className="label-sm uppercase tracking-wider text-navy-100 block mb-2">
               Our Commitment to Education
             </span>
-            <h2 className="heading-lg text-navy-300">The ELEVATE Framework</h2>
+            <h2 className="heading-lg text-navy-300">Our values: the ELEVATE framework</h2>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {ELEVATE_ITEMS.map((item, idx) => (
@@ -181,47 +160,21 @@ export function AboutPage({ focusSection = 'about' }) {
         </div>
 
         {/* Chairman Section */}
-        <div className="container my-fluid-3xl">
-          <div className="c-standout-portrait -image-left">
-            <div className="c-standout-portrait_grid">
-              <div className="c-standout-portrait_grid_item -visual">
-                <div className="c-standout-portrait_image">
-                  <figure
-                    className="c-image rounded-fluid-lg overflow-hidden -lazy-load -cover is-loaded"
-                    style={{ '--aspect-ratio': '1/1', background: '#f1f5f9' }}
-                  >
-                    <picture className="c-image_inner">
-                      <img
-                        width="520"
-                        height="520"
-                        className="c-image_img"
-                        alt={CHAIRMAN_MESSAGE.name}
-                        src={CHAIRMAN_MESSAGE.image}
-                        style={{ objectPosition: '50% 20%', objectFit: 'cover' }}
-                      />
-                    </picture>
-                  </figure>
-                </div>
-              </div>
-              <div className="c-standout-portrait_grid_item -content">
-                <div className="c-standout-portrait_head">
-                  <span className="label-sm uppercase tracking-wider text-navy-100 block mb-2">
-                    {CHAIRMAN_MESSAGE.eyebrow}
-                  </span>
-                  <h2 className="c-standout-portrait_title">{CHAIRMAN_MESSAGE.name}</h2>
-                  <p className="body-sm text-navy-100 mt-1">{CHAIRMAN_MESSAGE.role}</p>
-                </div>
-                <div className="c-standout-portrait_content">
-                  <div className="c-standout-portrait_content_text body-sm">
-                    {CHAIRMAN_MESSAGE.paragraphs.map((p, idx) => (
-                      <p key={idx}>{p}</p>
-                    ))}
-                  </div>
-                </div>
-              </div>
+        <section className="ges-section container">
+          <div className="ges-chair">
+            <img className="ges-chair_photo" src={CHAIRMAN_MESSAGE.image} alt={CHAIRMAN_MESSAGE.name} loading="lazy" />
+            <div className="ges-chair_body">
+              <p className="ges-section_eyebrow">{CHAIRMAN_MESSAGE.eyebrow} {CHAIRMAN_MESSAGE.title}</p>
+              <blockquote className="ges-chair_quote">
+                {CHAIRMAN_MESSAGE.paragraphs.map((para, idx) => (
+                  <p key={idx}>{para}</p>
+                ))}
+              </blockquote>
+              <p className="ges-chair_name">{CHAIRMAN_MESSAGE.name}</p>
+              <p className="ges-chair_role">{CHAIRMAN_MESSAGE.role}</p>
             </div>
           </div>
-        </div>
+        </section>
 
         {/* Management Team Grid */}
         <div id="leadership" className="container mt-fluid-xl mb-fluid-3xl">

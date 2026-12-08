@@ -56,7 +56,7 @@ export const GES_SITE = {
     },
   ],
   downloads: {
-    brochure: '/assets/downloads/GES Corporate Broucher.pdf',
+    brochure: '/assets/downloads/ges-corporate-brochure.pdf',
     awards: '/assets/downloads/awards.pdf',
   },
 };
@@ -91,12 +91,12 @@ export const HERO_SLIDES = [
   },
   {
     id: 4,
-    eyebrow: '24Hour',
+    eyebrow: 'Dedicated',
     title: 'Effective Support',
     ctaLabel: 'Contact Us',
     ctaHref: '/contact',
     image: '/assets/img/banner/ch-4.png',
-    alt: '24-Hour Effective Educational Support',
+    alt: 'Dedicated educational support from GES',
   },
 ];
 

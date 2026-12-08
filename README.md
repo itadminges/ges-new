@@ -1,21 +1,14 @@
 # ges-new
 
-GES Quality Education website — English-language build based on the reference
-school-group site, rebranded for Global Education Services Company (GES), Muscat,
-Sultanate of Oman.
+GES Quality Education website — Global Education Services Company (GES), Muscat, Sultanate of Oman.
 
 ## Structure
 
-- `react-app/` — React + Vite single-page app (the primary deployable site).
-  - `src/` — React components (`Header`, `Footer`, `PageView`, `VideoModal`).
-  - `public/pages/` — per-route page data (JSON: title + HTML payload).
-  - `public/routes-manifest.json` — route → page-data mapping (549 routes).
-  - `public/search-index.json` — client-side search index.
-  - `public/assets/` — GES logo and favicon.
-  - `public/wp-content/` — relative symlink to the shared `wp-content/` assets.
-- `wp-content/` — shared theme CSS/JS, sprite, and uploaded media.
-- `react-native-app/` — companion React Native app source.
-- `sitemap*.xml` — GES sitemaps (domain rewritten to `www.ges.om`).
+- `react-app/` — React + Vite single-page app (the deployable site).
+  - `src/pages/` — inner pages (About, Schools, Operational, Partner, Careers, News, Contact, Legal, 404).
+  - `src/components/` — header, footer, page banner and homepage sections.
+  - `src/data/gesData.js` — all site content (from ges.om).
+  - `public/` — images, PDFs, theme CSS/fonts, sitemap, robots and hosting rewrite rules.
 
 ## Develop
 
@@ -25,7 +18,7 @@ npm install
 npm run dev
 ```
 
-## Build
+## Build & deploy
 
 ```bash
 cd react-app
@@ -33,7 +26,5 @@ npm run build      # outputs to react-app/dist
 npm run preview    # serve the production build locally
 ```
 
-## Notes
-
-- `node_modules/` and `react-app/dist/` are intentionally not committed.
-- The site is deployed under `https://www.ges.om/`.
+Upload the contents of `react-app/dist/` to the web server. SPA fallback rules are included for
+Apache (`.htaccess`), Netlify (`_redirects`) and Vercel (`vercel.json`).

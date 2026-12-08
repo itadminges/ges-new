@@ -97,7 +97,7 @@ export function PartnerPage() {
               <span className="heading-xs text-navy-300">Al Shomoukh International Private School</span>
             </a>
             <a
-              href="http://www.shomoukh.com/"
+              href="http://www.alshomoukhnursery.com/"
               target="_blank"
               rel="noopener noreferrer"
               className="c-card-background -rounded p-8 flex flex-col items-center gap-4"

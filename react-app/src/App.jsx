@@ -12,6 +12,7 @@ import { CareersPage } from './pages/CareersPage';
 import { NewsPage } from './pages/NewsPage';
 import { ContactPage } from './pages/ContactPage';
 import { LegalPage } from './pages/LegalPage';
+import { NotFoundPage } from './pages/NotFoundPage';
 import { useScrollProgress } from './utils/useScrollProgress';
 
 function AppRoutes({ searchIndex }) {
@@ -54,26 +55,8 @@ function AppRoutes({ searchIndex }) {
         <Route path="/terms" element={<LegalPage type="terms" />} />
         <Route path="/cookies" element={<LegalPage type="cookies" />} />
 
-        {/* Legacy Template Route Aliases */}
-        <Route path="/qui-sommes-nous/vision-sainte-anne/*" element={<AboutPage focusSection="vision" />} />
-        <Route path="/qui-sommes-nous/lequipe/*" element={<AboutPage focusSection="leadership" />} />
-        <Route path="/qui-sommes-nous/*" element={<AboutPage focusSection="about" />} />
-        <Route path="/experience-sainte-anne/*" element={<SchoolsPage />} />
-        <Route path="/innovation/ecoles-partenaires/*" element={<PartnerPage />} />
-        <Route path="/innovation/publications/*" element={<NewsPage />} />
-        <Route path="/innovation/articles-de-presse/*" element={<NewsPage />} />
-        <Route path="/innovation/*" element={<OperationalPage />} />
-        <Route path="/osons-ecole/*" element={<OperationalPage />} />
-        <Route path="/osons-la-suite/*" element={<OperationalPage />} />
-        <Route path="/fondation/*" element={<PartnerPage />} />
-        <Route path="/carrieres/*" element={<CareersPage />} />
-        <Route path="/communiques/*" element={<NewsPage />} />
-        <Route path="/publications/*" element={<NewsPage />} />
-        <Route path="/nouvelles/*" element={<NewsPage />} />
-        <Route path="/nous-joindre/*" element={<ContactPage />} />
-        <Route path="/politique-de-confidentialite/*" element={<LegalPage type="privacy" />} />
 
-        <Route path="*" element={<Navigate to="/" replace />} />
+        <Route path="*" element={<NotFoundPage />} />
       </Routes>
       <Footer />
     </div>
