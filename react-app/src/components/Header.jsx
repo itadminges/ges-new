@@ -13,10 +13,21 @@ export function Header({ searchIndex }) {
     const el = containerRef.current;
     if (!el) return;
 
+    const closeDropdowns = () => {
+      el.querySelectorAll('.c-header-nav_button[aria-expanded="true"]').forEach((btn) => {
+        btn.setAttribute('aria-expanded', 'false');
+      });
+      el.querySelectorAll('.c-header-dropdown.is-active').forEach((dd) => {
+        dd.classList.remove('is-active');
+      });
+      document.documentElement.classList.remove('has-header-dropdown-open');
+    };
+
     const onClick = (e) => {
-      // Handle search modal open/close buttons
-      if (e.target.closest('[data-search-open], [data-search-toggler], [aria-controls*="search"], .js-search-toggle')) {
+      // Search modal open/close
+      if (e.target.closest('[data-search-toggler], [data-search-open]')) {
         e.preventDefault();
+        closeDropdowns();
         setSearchOpen((prev) => !prev);
         return;
       }
@@ -26,38 +37,63 @@ export function Header({ searchIndex }) {
         return;
       }
 
-      // Handle mobile menu toggle
-      const menuBtn = e.target.closest('[data-menu-toggle], .c-header_burger');
+      // Mobile menu toggle
+      const menuBtn = e.target.closest('[data-menu-toggler], .c-header_burger');
       if (menuBtn) {
         e.preventDefault();
-        document.documentElement.classList.toggle('has-menu-open');
+        closeDropdowns();
+        const isOpen = document.documentElement.classList.toggle('has-menu-open');
+        menuBtn.setAttribute('aria-expanded', String(isOpen));
         return;
       }
 
-      // Handle family modal toggle
-      const familyBtn = e.target.closest('[data-family-modal-toggle]');
+      // Family modal toggle
+      const familyBtn = e.target.closest('[data-family-modal-toggler]');
       if (familyBtn) {
         e.preventDefault();
         document.documentElement.classList.toggle('has-family-modal-open');
         return;
       }
 
-      // Handle desktop nav dropdowns
+      // Desktop nav dropdowns
       const navBtn = e.target.closest('.c-header-nav_button[aria-controls]');
       if (navBtn) {
         e.preventDefault();
-        const expanded = navBtn.getAttribute('aria-expanded') === 'true';
-        el.querySelectorAll('.c-header-nav_button[aria-expanded="true"]').forEach((btn) => {
-          btn.setAttribute('aria-expanded', 'false');
-        });
-        navBtn.setAttribute('aria-expanded', String(!expanded));
+        const wasExpanded = navBtn.getAttribute('aria-expanded') === 'true';
+        closeDropdowns();
+        if (!wasExpanded) {
+          navBtn.setAttribute('aria-expanded', 'true');
+          // Find matching dropdown target by index in data-header-dropdown-N-toggler
+          const attr = [...navBtn.attributes].find((a) => /^data-header-dropdown-(\d+)-toggler$/.test(a.name));
+          if (attr) {
+            const idx = attr.name.match(/^data-header-dropdown-(\d+)-toggler$/)[1];
+            const target = el.querySelector(`[data-header-dropdown-${idx}-target]`);
+            if (target) target.classList.add('is-active');
+          }
+          document.documentElement.classList.add('has-header-dropdown-open');
+        }
         return;
       }
 
       handleInternalLinkClick(e, navigate, () => {
+        closeDropdowns();
         document.documentElement.classList.remove('has-menu-open', 'has-family-modal-open');
         setSearchOpen(false);
       });
+    };
+
+    const onDocClick = (e) => {
+      if (!el.contains(e.target)) {
+        closeDropdowns();
+      }
+    };
+
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') {
+        closeDropdowns();
+        document.documentElement.classList.remove('has-menu-open', 'has-family-modal-open');
+        setSearchOpen(false);
+      }
     };
 
     const onSubmit = (e) => {
@@ -73,9 +109,13 @@ export function Header({ searchIndex }) {
 
     el.addEventListener('click', onClick);
     el.addEventListener('submit', onSubmit);
+    document.addEventListener('click', onDocClick);
+    document.addEventListener('keydown', onKeyDown);
     return () => {
       el.removeEventListener('click', onClick);
       el.removeEventListener('submit', onSubmit);
+      document.removeEventListener('click', onDocClick);
+      document.removeEventListener('keydown', onKeyDown);
     };
   }, [navigate]);
 
@@ -95,7 +135,7 @@ export function Header({ searchIndex }) {
         dangerouslySetInnerHTML={{ __html: layoutParts.headerArea }}
       />
       {searchOpen && (
-        <div className="react-search-overlay" role="dialog" aria-modal="true" aria-label="Search">
+        <div className="react-search-overlay" role="dialog" aria-modal="true" aria-label="Search" onClick={(e) => { if (e.target === e.currentTarget) setSearchOpen(false); }}>
           <div className="react-search-box">
             <div className="react-search-header">
               <input
