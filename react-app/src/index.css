@@ -672,3 +672,6 @@
 .ges-pagehero.-plain::before { display: none; }
 .ges-pagehero.-plain .ges-pagehero_title { color: #0a1226; }
 @media (max-width: 699px) { .ges-pagehero { padding: 120px 0 40px; min-height: 300px; } }
+
+/* Hamburger only on mobile/tablet; desktop uses the inline nav */
+@media (min-width: 1200px) { .c-header_burger { display: none !important; } }
